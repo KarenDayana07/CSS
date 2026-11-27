@@ -37,7 +37,7 @@ body.app-layout {
   background-color: var(--color-secundario);
 
   /* Flexbox para toda la página */
-  display: flex;
+  display: grid;
   flex-direction: column;
   min-height: 100vh;
 }
