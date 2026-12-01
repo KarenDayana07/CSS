@@ -30,25 +30,30 @@
   padding: 0;
 }
 
-/* 3. MACRO-ARQUITECTURA (El Layout Global) */
+/* 3. MACRO-ARQUITECTURA (GRID GLOBAL) */
 body.app-layout {
   font-family: var(--fuente-principal);
   color: var(--color-texto);
   background-color: var(--color-secundario);
-
-  /* Flexbox para toda la página */
-  display: grid;
-  flex-direction: column;
   min-height: 100vh;
+
+  display: grid;
+  
+  /* MAPA DE LA PÁGINA: Header arriba, Productos a la izquierda, Menú a la derecha */
+  grid-template-areas: 
+    "header header"
+    "contenido sidebar"
+    "footer footer";
+    
+  grid-template-rows: auto 1fr auto;
+  
+  grid-template-columns: 1fr 250px; 
+  
+  gap: var(--espaciado-grande);
 }
 
-.main-wrapper {
-  display: flex;
-  flex: 1;
-}
-
+/* El main ahora se llama "contenido" en la cuadrícula */
 .main {
-  flex: 1;
-  padding: var(--espaciado-grande);
-  background-color: var(--color-secundario);
+  grid-area: contenido;
+  padding-top: var(--espaciado-grande);
 }

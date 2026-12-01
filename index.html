@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Momento 2 - Mi Tienda</title>
+  <title>Lino & Tierra</title>
   <!-- Fuente Poppins de Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css" />
@@ -31,87 +31,79 @@
     </nav>
   </header>
 
-  <!-- ENVOLTORIO CENTRAL -->
-  <div class="main-wrapper">
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main">
+    <section class="catalog">
+      <h2 class="catalog__title">Productos Destacados</h2>
 
-    <!-- CONTENIDO PRINCIPAL -->
-    <main class="main">
-      <section class="catalog">
+      <div class="catalog__grid">
 
-        <!-- TÍTULO ARRIBA DE TODO -->
-        <h2 class="catalog__title">Productos Destacados</h2>
+        <!-- TARJETA 1 -->
+        <article class="card">
+          <img src="recursos/camisa.png" alt="Camiseta" class="card__image" />
+          <h2 class="card__title">Camisetas</h2>
+          <p class="card__desc">Camisetas de algodón cómodas y frescas para el día a día.</p>
+          <div class="card__price-wrapper">
+            <p class="card__price">$50.000</p>
+          </div>
+          <a href="#" class="btn">Comprar</a>
+        </article>
 
-        <!-- ENVOLTORIO DE LA CUADRÍCULA DE PRODUCTOS -->
-        <div class="catalog">
+        <!-- TARJETA 2 (DESTACADA) -->
+        <article class="card card--destacada">
+          <img src="recursos/pantalones.png" alt="Pantalón" class="card__image" />
+          <h2 class="card__title">Pantalón</h2>
+          <p class="card__desc">Jean de alta durabilidad con corte moderno.</p>
+          <div class="card__price-wrapper">
+            <p class="card__price">$120.000</p>
+          </div>
+          <a href="#" class="btn">Comprar</a>
+        </article>
 
-          <!-- TARJETA 1 -->
-          <article class="card">
-            <img src="recursos/camisa.png" alt="Camiseta" class="card__image" />
-            <h2 class="card__title">Camisetas</h2>
-            <p class="card__desc">Camisetas de algodón cómodas y frescas para el día a día.</p>
-            <div class="card__price-wrapper">
-              <p class="card__price">$50.000</p>
-            </div>
-            <a href="#" class="btn">Comprar</a>
-          </article>
+        <!-- TARJETA 3 -->
+        <article class="card">
+          <img src="recursos/zapatos.png" alt="Zapatillas" class="card__image" />
+          <h2 class="card__title">Zapatillas</h2>
+          <p class="card__desc">Zapatillas deportivas y elegantes para cualquier ocasión.</p>
+          <div class="card__price-wrapper">
+            <p class="card__price">$200.000</p>
+          </div>
+          <a href="#" class="btn">Comprar</a>
+        </article>
 
-          <!-- TARJETA 2 (DESTACADA) -->
-          <article class="card card--destacada">
-            <img src="recursos/pantalones.png" alt="Pantalón" class="card__image" />
-            <h2 class="card__title">Pantalón</h2>
-            <p class="card__desc">Jean de alta durabilidad con corte moderno.</p>
-            <div class="card__price-wrapper">
-              <p class="card__price">$120.000</p>
-            </div>
-            <a href="#" class="btn">Comprar</a>
-          </article>
+        <!-- TARJETA 4 -->
+        <article class="card">
+          <img src="recursos/gorra.png" alt="Gorra" class="card__image" />
+          <h2 class="card__title">Gorras</h2>
+          <p class="card__desc">Gorras ajustables con diseño moderno y ligero.</p>
+          <div class="card__price-wrapper">
+            <p class="card__price">$35.000</p>
+          </div>
+          <a href="#" class="btn">Comprar</a>
+        </article>
 
-          <!-- TARJETA 3 -->
-          <article class="card">
-            <img src="recursos/zapatos.png" alt="Zapatillas" class="card__image" />
-            <h2 class="card__title">Zapatillas</h2>
-            <p class="card__desc">Zapatillas deportivas y elegantes para cualquier ocasión.</p>
-            <div class="card__price-wrapper">
-              <p class="card__price">$200.000</p>
-            </div>
-            <a href="#" class="btn">Comprar</a>
-          </article>
+      </div>
+    </section>
+  </main>
 
-          <!-- TARJETA 4 -->
-          <article class="card">
-            <img src="recursos/gorra.png" alt="Gorra" class="card__image" />
-            <h2 class="card__title">Gorras</h2>
-            <p class="card__desc">Gorras ajustables con diseño moderno y ligero.</p>
-            <div class="card__price-wrapper">
-              <p class="card__price">$35.000</p>
-            </div>
-            <a href="#" class="btn">Comprar</a>
-          </article>
+  <!-- BARRA LATERAL -->
+  <aside class="sidebar">
+    <h2 class="sidebar__title">Categorías</h2>
+    <ul class="sidebar__list">
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Ropa</a></li>
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Calzado</a></li>
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Accesorios</a></li>
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Ofertas</a></li>
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Novedades</a></li>
+    </ul>
 
-        </div> <!-- Cierre de catalog__grid -->
-      </section>
-    </main>
-
-    <!-- BARRA LATERAL -->
-    <aside class="sidebar">
-      <h2 class="sidebar__title">Categorías</h2>
-      <ul class="sidebar__list">
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Ropa</a></li>
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Calzado</a></li>
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Accesorios</a></li>
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Ofertas</a></li>
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Novedades</a></li>
-      </ul>
-
-      <h2 class="sidebar__title">Marcas</h2>
-      <ul class="sidebar__list">
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Nike</a></li>
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Adidas</a></li>
-        <li class="sidebar__item"><a href="#" class="sidebar__link">Puma</a></li>
-      </ul>
-    </aside>
-
-  </div> <!-- Cierre del main-wrapper -->
+    <h2 class="sidebar__title">Marcas</h2>
+    <ul class="sidebar__list">
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Nike</a></li>
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Adidas</a></li>
+      <li class="sidebar__item"><a href="#" class="sidebar__link">Puma</a></li>
+    </ul>
+  </aside>
 
   <!-- PIE DE PÁGINA -->
   <footer class="footer">
