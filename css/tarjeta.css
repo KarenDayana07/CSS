@@ -25,7 +25,7 @@
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
   position: relative;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-  
+
   /* Flexbox interno para que los botones siempre queden abajo */
   display: flex;
   flex-direction: column;
@@ -55,7 +55,8 @@
   font-size: 13px;
   color: var(--color-texto-suave);
   margin-bottom: var(--espaciado-medio);
-  flex-grow: 1; /* Empuja el botón hacia el fondo */
+  flex-grow: 1;
+  /* Empuja el botón hacia el fondo */
 }
 
 .card__price-wrapper {
