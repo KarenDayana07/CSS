@@ -36,24 +36,29 @@ body.app-layout {
   color: var(--color-texto);
   background-color: var(--color-secundario);
   min-height: 100vh;
-
   display: grid;
-  
-  /* MAPA DE LA PÁGINA: Header arriba, Productos a la izquierda, Menú a la derecha */
-  grid-template-areas: 
-    "header header"
-    "contenido sidebar"
-    "footer footer";
-    
-  grid-template-rows: auto 1fr auto;
-  
-  grid-template-columns: 1fr 250px; 
-  
+  grid-template-areas:
+    "header"
+    "contenido"
+    "sidebar"
+    "footer";
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-columns: 1fr;
   gap: var(--espaciado-grande);
 }
 
-/* El main ahora se llama "contenido" en la cuadrícula */
 .main {
   grid-area: contenido;
   padding-top: var(--espaciado-grande);
+}
+
+@media (min-width: 768px) {
+  body.app-layout {
+    grid-template-areas:
+      "header header"
+      "sidebar contenido"
+      "footer footer";
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr;
+  }
 }

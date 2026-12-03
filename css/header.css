@@ -1,11 +1,14 @@
 .header {
   grid-area: header;
   background-color: var(--color-fondo);
-  padding: var(--espaciado-medio) var(--espaciado-grande);
+  padding: var(--espaciado-medio);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
   display: flex;
-  justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
+  gap: var(--espaciado-pequeno);
 }
 
 .header__brand {
@@ -28,8 +31,12 @@
 
 .nav__list {
   display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--espaciado-medio);
   list-style: none;
+  width: 100%;
 }
 
 .nav__link {
@@ -41,4 +48,17 @@
 
 .nav__link:hover {
   color: var(--color-boton);
+}
+
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: var(--espaciado-medio);
+  }
+
+  .nav__list {
+    flex-direction: row;
+    gap: var(--espaciado-medio);
+  }
 }
